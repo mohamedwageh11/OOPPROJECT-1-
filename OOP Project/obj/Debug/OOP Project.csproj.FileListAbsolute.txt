@@ -1,0 +1,17 @@
+C:\Users\dell\source\repos\OOP Project\OOP Project\bin\Debug\OOP Project.exe.config
+C:\Users\dell\source\repos\OOP Project\OOP Project\bin\Debug\OOP Project.exe
+C:\Users\dell\source\repos\OOP Project\OOP Project\bin\Debug\OOP Project.pdb
+C:\Users\dell\source\repos\OOP Project\OOP Project\bin\Debug\Guna.UI2.dll
+C:\Users\dell\source\repos\OOP Project\OOP Project\obj\Debug\OOP Project.csproj.AssemblyReference.cache
+C:\Users\dell\source\repos\OOP Project\OOP Project\obj\Debug\OOP_Project.Properties.Resources.resources
+C:\Users\dell\source\repos\OOP Project\OOP Project\obj\Debug\OOP_Project.adddonation2.resources
+C:\Users\dell\source\repos\OOP Project\OOP Project\obj\Debug\OOP_Project.donationhistory2.resources
+C:\Users\dell\source\repos\OOP Project\OOP Project\obj\Debug\OOP_Project.beneficiaries2.resources
+C:\Users\dell\source\repos\OOP Project\OOP Project\obj\Debug\OOP_Project.reports2.resources
+C:\Users\dell\source\repos\OOP Project\OOP Project\obj\Debug\OOP_Project.about2.resources
+C:\Users\dell\source\repos\OOP Project\OOP Project\obj\Debug\OOP Project.csproj.GenerateResource.cache
+C:\Users\dell\source\repos\OOP Project\OOP Project\obj\Debug\OOP Project.csproj.CoreCompileInputs.cache
+C:\Users\dell\source\repos\OOP Project\OOP Project\obj\Debug\OOP Proj.4FA8A21F.Up2Date
+C:\Users\dell\source\repos\OOP Project\OOP Project\obj\Debug\OOP Project.exe
+C:\Users\dell\source\repos\OOP Project\OOP Project\obj\Debug\OOP Project.pdb
+C:\Users\dell\source\repos\OOP Project\OOP Project\obj\Debug\OOP_Project.Form1.resources
